@@ -6,7 +6,7 @@ game. Contributions are welcome under the Apache License 2.0.
 
 ## Development
 
-Prerequisites: Go 1.27.4 or newer and Docker (OrbStack or Docker Desktop).
+Prerequisites: Go 1.27.5 or newer and Docker (OrbStack or Docker Desktop).
 No Node installation is needed; the first web build downloads the pinned
 NSGo module.
 
