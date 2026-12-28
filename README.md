@@ -125,13 +125,13 @@ cached as immutable, `index.html` and `nsgo.json` are revalidated by a content E
 `.br`/`.gz` files are served with their `Content-Encoding` when the browser
 accepts them.
 
-The build output is about 30 MB, mostly WebAssembly; the browser downloads it
+The build output is about 40 MB, mostly WebAssembly; the browser downloads it
 once. NSGo's web target is an app platform, not a static site generator: the
 page is one app entry, as this dashboard needs.
 
 ## Quick start
 
-Prerequisites: Go 1.27.4+ and Docker (OrbStack or Docker Desktop). No Node
+Prerequisites: Go 1.27.5+ and Docker (OrbStack or Docker Desktop). No Node
 installation is needed; the first build downloads the pinned NSGo module.
 
 ```sh
